@@ -1,0 +1,18 @@
+{% extends "layouts/base.html" %}
+{% block title %} List of Books {% endblock title %}
+{% block stylesheets %}
+<style>
+    h1 { color: green; }
+    h2 { color: lightskyblue; }
+    p  { font-family: verdana; font-size: 20px; }
+</style>
+{% endblock stylesheets %}
+{% block content %}
+    <h1>List of Books</h1>
+    <a href="{% url 'books.view_one_book' 123 %}"><h2>1) Internet &amp; World Wide Web How to Program</h2></a>
+    <hr>
+    <a href="{% url 'books.view_one_book' 456 %}"><h2>2) Secrets of Reverse Engineering</h2></a>
+    <hr>
+    <h2>3) Images in Another Folder</h2>
+    <hr>
+{% endblock content %}

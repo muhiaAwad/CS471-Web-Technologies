@@ -1,0 +1,10 @@
+*.pyc
+__pycache__
+.venv
+venv/
+env/
+*.log
+db.sqlite3
+*.DS_Store
+**/__pycache__
+**/migrations

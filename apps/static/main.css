@@ -1,0 +1,59 @@
+/* Lab 5 - Links */
+#link1 {
+    display: block;
+    text-align: center;
+    padding: 15px;
+    background-color: #90EE90;
+    color: #0000EE;
+}
+
+#link2 {
+    display: block;
+    text-align: center;
+    padding: 15px;
+    background-color: #555555;
+    color: #add8e6;
+}
+
+#link3 {
+    display: block;
+    text-align: center;
+    padding: 15px;
+    background-color: #000000;
+    color: #ffffff;
+}
+
+a:visited { color: purple; }
+a:hover { color: red; }
+a:active { color: orange; }
+
+/* Lab 5 - Text formatting */
+h1.formatting {
+    color: green;
+    background-color: #f5f5dc;
+    padding: 10px;
+}
+
+/* Lab 5 - Listing */
+h1.listing {
+    color: white;
+    background-color: teal;
+    padding: 10px;
+    font-style: italic;
+}
+
+/* Lab 5 - Tables */
+table {
+    border-collapse: collapse;
+    margin: 10px;
+}
+
+table, th, td {
+    border: 1px solid black;
+    padding: 5px;
+}
+
+th {
+    font-weight: bold;
+    background-color: #f2f2f2;
+}
