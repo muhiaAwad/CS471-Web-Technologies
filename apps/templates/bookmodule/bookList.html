@@ -1,0 +1,17 @@
+{% extends "layouts/base.html" %}
+{% block title %} Search Results {% endblock title %}
+{% block content %}
+    <h1>Search Results</h1>
+    {% if books %}
+        {% for book in books %}
+            <div>
+                <h3>{{ book.title }}</h3>
+                <p>Author: {{ book.author }}</p>
+                <p>ID: {{ book.id }}</p>
+                <hr>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>No books found!</p>
+    {% endif %}
+{% endblock content %}
